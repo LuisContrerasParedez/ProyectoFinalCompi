@@ -25,22 +25,4 @@ Instalación y uso
 3. Compilar el proyecto (Build -> Build Solution).
 4. Ejecutar (Debug -> Start Debugging o Start Without Debugging).
 
-Consejos
 
-- Asegúrese de compilar en la configuración adecuada (Debug/Release) según necesite.
-- Si existen errores relacionados con versiones de .NET, cambie el Target Framework del proyecto desde las propiedades del proyecto.
-
-Contribuir
-
-1. Hacer fork del repositorio.
-2. Crear una rama con la mejora o corrección (git checkout -b feature/nombre).
-3. Hacer commits claros y descriptivos.
-4. Enviar pull request describiendo los cambios.
-
-Licencia
-
-Incluya aquí la licencia aplicable (por ejemplo MIT) o indique que debe añadirse si el repositorio aún no la tiene.
-
-Contacto
-
-Abrir un issue en el repositorio para preguntas, errores o sugerencias.
